@@ -135,19 +135,6 @@ textarea {
   background: linear-gradient( to right, orange,white,green);
   transition: transform 0.3s ease;
    
-  /* height: 30px;
-  width: 140px;
-  background: #5E5DF0;
-  border-radius: 999px;
-  box-shadow: #5E5DF0 0 10px 20px -10px;
-  box-sizing: border-box;
-  color: #FFFFFF;
-  text-align: center;
-  font-size: 14px;
-  font-weight: 500;
-  opacity: 1;
-  outline: 0 solid transparent;
-  padding: 8px 18px; */
  
 }
 
@@ -193,13 +180,13 @@ textarea {
 #text-box h1{
   font-size: 40px;
   margin: 0;
-  sss
+
 }
 #text-box h2{
-  font-size: 24px;
-  margin-top: 15px;
-  font-weight: normal;
-  line-height: 1.5;
+  font-size:24px;
+  margin-top:15px;
+  font-weight:normal;
+  line-height: .5;
 
 }
 #text-box p{
